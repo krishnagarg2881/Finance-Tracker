@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finance Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+        <h1>Finance Tracker</h1>
+    </header>
+
+    <!-- DASHBOARD -->
+
+    <section class="dashboard">
+
+        <div class="card balance">
+            <h3>Balance</h3>
+            <p id="balance">₹0</p>
+        </div>
+
+        <div class="card income">
+            <h3>Income</h3>
+            <p id="income">₹0</p>
+        </div>
+
+        <div class="card expense">
+            <h3>Expense</h3>
+            <p id="expense">₹0</p>
+        </div>
+
+    </section>
+
+    <!-- TRANSACTION FORM -->
+
+    <section class="transaction-form">
+
+        <h2>Add Transaction</h2>
+
+        <form id="transactionForm">
+
+            <input 
+                type="text" 
+                id="description"
+                placeholder="Description"
+                required
+            >
+
+            <input 
+                type="number" 
+                id="amount"
+                placeholder="Amount"
+                required
+            >
+
+            <select id="type">
+
+                <option value="income">Income</option>
+
+                <option value="expense">Expense</option>
+
+            </select>
+
+            <button type="submit">
+                Add
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- TRANSACTION HISTORY -->
+
+    <section class="history">
+
+        <div class="history-header">
+
+            <h2>Transaction History</h2>
+
+            <button id="showRecordsBtn">
+                Show Records
+            </button>
+
+        </div>
+
+        <ul id="transactionList">
+
+        </ul>
+
+    </section>
+
+    <!-- ALL RECORDS SECTION -->
+
+    <section class="history" id="recordsSection">
+
+        <h2>All Transaction Records</h2>
+
+        <ul id="recordsList">
+
+        </ul>
+
+    </section>
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
